@@ -1,4 +1,12 @@
 Latest revision — 2026-12-07
+All 1,693 brush SVGs now have a relaxed, legible treatment with reduced slant and no inter-stroke connectors, requested by the owner.
+All 1,693 regular SVGs remain byte-identical. Stroke-path counts are unchanged.
+See provenance/brush_revision.json and provenance/verified_pairs.json for current
+brush hashes; the generation manifest below records the preceding generation.
+No font packaging or export was performed. Prior licenses and notices retained.
+
+Historical generation notice:
+Latest revision — 2026-12-07
 All 1,693 brush SVGs now have a more cursive treatment, requested by the owner.
 All 1,693 regular SVGs remain byte-identical. Stroke-path counts are unchanged.
 See provenance/brush_revision.json and provenance/verified_pairs.json for current
