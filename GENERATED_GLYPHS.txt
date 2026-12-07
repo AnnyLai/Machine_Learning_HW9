@@ -1,3 +1,11 @@
+Latest revision — 2026-12-07
+All 1,693 brush SVGs now have a more cursive treatment, requested by the owner.
+All 1,693 regular SVGs remain byte-identical. Stroke-path counts are unchanged.
+See provenance/brush_revision.json and provenance/verified_pairs.json for current
+brush hashes; the generation manifest below records the preceding generation.
+No font packaging or export was performed. Prior licenses and notices retained.
+
+Historical generation notice:
 Generated InkTrace manuscript glyphs — 2026-12-07
 
 This continuation adds 1,348 synthetic pairs (2,696 SVGs): 千字文 920,
