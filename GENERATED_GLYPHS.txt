@@ -1,0 +1,37 @@
+Generated InkTrace manuscript glyphs — 2026-12-07
+
+This continuation adds 1,348 synthetic pairs (2,696 SVGs): 千字文 920,
+注音符號 42, 平假名、片假名 205, 其他 181. Existing repository glyphs
+are preserved byte-for-byte. 皇 was added in the preceding commit by
+composing the writer's existing 人, 日 and 玉 stroke outlines.
+
+These additions are generated reference-guided handwriting variants,
+not records of manual pen input. Reference medians supply the structure;
+the writer's existing regular/rough stroke geometry and width profiles
+supply the style. The two sides contain the same number of stroke paths.
+Brush strokes are not required to exceed the frame. No font packaging,
+font export or Morphing deployment is included in this continuation.
+
+Geometry sources:
+AnimCJK — Copyright 2016–2026 FM&SH
+https://github.com/parsimonhi/animCJK
+Pinned revision: 5bcfadee2ecdea8f87bea22fef6985017b116191
+Make Me a Hanzi — https://github.com/skishore/makemeahanzi
+Pinned revision: bddc96d41bef78427ed0e034e9f7e31d71fd1b92
+Arphic font-derived data — Copyright (C) 1999 Arphic Technology Co., Ltd.
+
+Reference-derived glyph modifications are freely available under the
+Arphic Public License in provenance/licenses/ARPHICPL.TXT. For AnimCJK
+kana and Bopomofo data, the Arphic Public License option is used rather
+than its optional LGPL license. Upstream copyright/license notices are
+included alongside that license. Independently supplied user originals
+are not relicensed by this notice.
+
+Modifications: stroke median resampling and smoothing; nearest writer
+stroke selection; regular/rough geometry blending and measured width
+profiles; filled-outline conversion; em-frame positioning; explicit
+tone/voicing-mark construction and listed component compositions.
+Per-glyph source paths, stroke donors, stroke counts and final Git blob
+SHA values are recorded in provenance/generation_manifest.json.
+Each modified SVG embeds a dated modification notice. Supplied AS IS,
+without warranty; see the complete license for redistribution terms.
