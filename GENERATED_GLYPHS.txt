@@ -1,3 +1,14 @@
+Latest hard-pen revision — 2026-12-10
+The 1,349 generated hard-pen additions were reduced to the writer original
+79-Chinese-glyph size distribution. Exact original glyph outlines were reused
+for matching characters; other glyphs use endpoint-pinned writer-stroke shape
+and width transfer. This remains a synthetic approximation of the handwriting.
+The 344 originally uploaded hard-pen glyphs and all 1,693 brush glyphs are
+byte-identical to the preceding revision. Stroke-path counts are unchanged.
+See provenance/hardpen_revision.json and provenance/verified_pairs.json for
+current hashes and donor sources. Prior source and license notices retained.
+
+Historical notices:
 Latest revision — 2026-12-07
 All 1,693 brush SVGs now have a relaxed, legible treatment with reduced slant and no inter-stroke connectors, requested by the owner.
 All 1,693 regular SVGs remain byte-identical. Stroke-path counts are unchanged.
